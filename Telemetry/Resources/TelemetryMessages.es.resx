@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <data name="DataRecordCreatedSuccessfully" xml:space="preserve">
+        <value>Registro de datos creado exitosamente.</value>
+    </data>
+</root>

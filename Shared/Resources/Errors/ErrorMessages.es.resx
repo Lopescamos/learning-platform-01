@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <data name="GenericError" xml:space="preserve">
+        <value>Ocurrió un error.</value>
+    </data>
+    <data name="OperationCancelled" xml:space="preserve">
+        <value>La operación fue cancelada.</value>
+    </data>
+
+    <data name="TelemetryError.PotNotFound" xml:space="preserve">
+        <value>No existe un pot con la dirección MAC proporcionada.</value>
+    </data>
+    <data name="TelemetryError.InvalidMacAddress" xml:space="preserve">
+        <value>La dirección MAC proporcionada es inválida.</value>
+    </data>
+    <data name="TelemetryError.InvalidTargetHumidityLevel" xml:space="preserve">
+        <value>El nivel de humedad objetivo debe estar entre 40.0 y 90.0.</value>
+    </data>
+    <data name="TelemetryError.InvalidHumidityLevel" xml:space="preserve">
+        <value>El nivel de humedad debe ser un valor positivo.</value>
+    </data>
+    <data name="TelemetryError.InvalidEmittedAt" xml:space="preserve">
+        <value>El valor de emittedAt es inválido.</value>
+    </data>
+    <data name="TelemetryError.OperationCancelled" xml:space="preserve">
+        <value>La operación del registro de datos fue cancelada.</value>
+    </data>
+    <data name="TelemetryError.DatabaseError" xml:space="preserve">
+        <value>Ocurrió un error de base de datos durante la operación del registro de datos.</value>
+    </data>
+    <data name="TelemetryError.InternalServerError" xml:space="preserve">
+        <value>Ocurrió un error interno inesperado en Telemetry.</value>
+    </data>
+
+    <data name="AllocationError.PotNotFound" xml:space="preserve">
+        <value>Pot no encontrado.</value>
+    </data>
+    <data name="AllocationError.OperationCancelled" xml:space="preserve">
+        <value>La operación del pot fue cancelada.</value>
+    </data>
+    <data name="AllocationError.DatabaseError" xml:space="preserve">
+        <value>Ocurrió un error de base de datos durante la operación del pot.</value>
+    </data>
+    <data name="AllocationError.InternalServerError" xml:space="preserve">
+        <value>Ocurrió un error interno inesperado en Allocation.</value>
+    </data>
+</root>
