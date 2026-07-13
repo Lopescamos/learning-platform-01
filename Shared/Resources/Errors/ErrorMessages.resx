@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="GenericError" xml:space="preserve">
+    <value>An error occurred.</value>
+  </data>
+  <data name="OperationCancelled" xml:space="preserve">
+    <value>The operation was cancelled.</value>
+  </data>
+
+  <data name="AssetsError.DuplicateVehiclePlate" xml:space="preserve">
+    <value>A bus with vehicle plate {0} already exists.</value>
+  </data>
+  <data name="AssetsError.InvalidBusData" xml:space="preserve">
+    <value>Invalid bus data provided.</value>
+  </data>
+  <data name="AssetsError.BusNotFound" xml:space="preserve">
+    <value>Bus not found.</value>
+  </data>
+  <data name="AssetsError.OperationCancelled" xml:space="preserve">
+    <value>Bus operation was cancelled.</value>
+  </data>
+  <data name="AssetsError.DatabaseError" xml:space="preserve">
+    <value>A database error occurred during the bus operation.</value>
+  </data>
+  <data name="AssetsError.InternalServerError" xml:space="preserve">
+    <value>An unexpected internal error occurred in Assets.</value>
+  </data>
+
+  <data name="OperationsError.StudentNotFound" xml:space="preserve">
+    <value>Student not found.</value>
+  </data>
+  <data name="OperationsError.BusNotFound" xml:space="preserve">
+    <value>The referenced bus was not found.</value>
+  </data>
+  <data name="OperationsError.StudentAlreadyAssigned" xml:space="preserve">
+    <value>The student is already assigned to a bus.</value>
+  </data>
+  <data name="OperationsError.SiblingOnDifferentBus" xml:space="preserve">
+    <value>Students sharing the same parent must be assigned to the same bus.</value>
+  </data>
+  <data name="OperationsError.BusCapacityExceeded" xml:space="preserve">
+    <value>The bus has reached its total seats capacity.</value>
+  </data>
+  <data name="OperationsError.InvalidAssignmentData" xml:space="preserve">
+    <value>Invalid assignment data provided.</value>
+  </data>
+  <data name="OperationsError.OperationCancelled" xml:space="preserve">
+    <value>Assignment operation was cancelled.</value>
+  </data>
+  <data name="OperationsError.DatabaseError" xml:space="preserve">
+    <value>A database error occurred during the assignment operation.</value>
+  </data>
+  <data name="OperationsError.InternalServerError" xml:space="preserve">
+    <value>An unexpected internal error occurred in Operations.</value>
+  </data>
+</root>

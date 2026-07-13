@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <data name="BusCreatedSuccessfully" xml:space="preserve">
+        <value>Bus creado exitosamente.</value>
+    </data>
+</root>

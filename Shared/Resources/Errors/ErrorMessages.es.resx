@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="GenericError" xml:space="preserve">
+    <value>Ocurrió un error.</value>
+  </data>
+  <data name="OperationCancelled" xml:space="preserve">
+    <value>La operación fue cancelada.</value>
+  </data>
+
+  <data name="AssetsError.DuplicateVehiclePlate" xml:space="preserve">
+    <value>Ya existe un bus con la placa {0}.</value>
+  </data>
+  <data name="AssetsError.InvalidBusData" xml:space="preserve">
+    <value>Datos de bus inválidos proporcionados.</value>
+  </data>
+  <data name="AssetsError.BusNotFound" xml:space="preserve">
+    <value>Bus no encontrado.</value>
+  </data>
+  <data name="AssetsError.OperationCancelled" xml:space="preserve">
+    <value>La operación de bus fue cancelada.</value>
+  </data>
+  <data name="AssetsError.DatabaseError" xml:space="preserve">
+    <value>Ocurrió un error de base de datos durante la operación de bus.</value>
+  </data>
+  <data name="AssetsError.InternalServerError" xml:space="preserve">
+    <value>Ocurrió un error interno inesperado en Assets.</value>
+  </data>
+
+  <data name="OperationsError.StudentNotFound" xml:space="preserve">
+    <value>Estudiante no encontrado.</value>
+  </data>
+  <data name="OperationsError.BusNotFound" xml:space="preserve">
+    <value>El bus referenciado no fue encontrado.</value>
+  </data>
+  <data name="OperationsError.StudentAlreadyAssigned" xml:space="preserve">
+    <value>El estudiante ya está asignado a un bus.</value>
+  </data>
+  <data name="OperationsError.SiblingOnDifferentBus" xml:space="preserve">
+    <value>Los estudiantes con el mismo padre deben asignarse al mismo bus.</value>
+  </data>
+  <data name="OperationsError.BusCapacityExceeded" xml:space="preserve">
+    <value>El bus alcanzó su capacidad total de asientos.</value>
+  </data>
+  <data name="OperationsError.InvalidAssignmentData" xml:space="preserve">
+    <value>Datos de asignación inválidos proporcionados.</value>
+  </data>
+  <data name="OperationsError.OperationCancelled" xml:space="preserve">
+    <value>La operación de asignación fue cancelada.</value>
+  </data>
+  <data name="OperationsError.DatabaseError" xml:space="preserve">
+    <value>Ocurrió un error de base de datos durante la operación de asignación.</value>
+  </data>
+  <data name="OperationsError.InternalServerError" xml:space="preserve">
+    <value>Ocurrió un error interno inesperado en Operations.</value>
+  </data>
+</root>
