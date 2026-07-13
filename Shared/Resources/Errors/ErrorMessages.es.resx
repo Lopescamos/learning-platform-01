@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <data name="GenericError" xml:space="preserve"><value>Ocurrió un error.</value></data>
+    <data name="OperationCancelled" xml:space="preserve"><value>La operación fue cancelada.</value></data>
+
+    <data name="InventoryError.ThingNotFound" xml:space="preserve"><value>Thing no encontrado.</value></data>
+    <data name="InventoryError.DuplicateSerialNumber" xml:space="preserve"><value>Ya existe un thing con ese serial number.</value></data>
+    <data name="InventoryError.InvalidMaximumTemperatureThreshold" xml:space="preserve"><value>MaximumTemperatureThreshold debe estar entre -40.00 y 85.00.</value></data>
+    <data name="InventoryError.InvalidMinimumHumidityThreshold" xml:space="preserve"><value>MinimumHumidityThreshold debe estar entre 0.00 y 100.00.</value></data>
+    <data name="InventoryError.InvalidModel" xml:space="preserve"><value>Model no debe ser nulo o vacío.</value></data>
+    <data name="InventoryError.OperationCancelled" xml:space="preserve"><value>La operación del thing fue cancelada.</value></data>
+    <data name="InventoryError.DatabaseError" xml:space="preserve"><value>Ocurrió un error de base de datos durante la operación del thing.</value></data>
+    <data name="InventoryError.InternalServerError" xml:space="preserve"><value>Ocurrió un error interno inesperado en Inventory.</value></data>
+
+    <data name="ObservabilityError.ThingStateNotFound" xml:space="preserve"><value>Thing state no encontrado.</value></data>
+    <data name="ObservabilityError.ThingNotFound" xml:space="preserve"><value>El thing referenciado no existe.</value></data>
+    <data name="ObservabilityError.DuplicateThingStateAtCollectedAt" xml:space="preserve"><value>Ya existe un thing state para el mismo serial number y collectedAt.</value></data>
+    <data name="ObservabilityError.InvalidCurrentOperationMode" xml:space="preserve"><value>CurrentOperationMode debe ser un entero entre 0 y 2.</value></data>
+    <data name="ObservabilityError.InvalidCollectedAt" xml:space="preserve"><value>CollectedAt no puede ser posterior a la fecha actual.</value></data>
+    <data name="ObservabilityError.OperationCancelled" xml:space="preserve"><value>La operación del thing state fue cancelada.</value></data>
+    <data name="ObservabilityError.DatabaseError" xml:space="preserve"><value>Ocurrió un error de base de datos durante la operación del thing state.</value></data>
+    <data name="ObservabilityError.InternalServerError" xml:space="preserve"><value>Ocurrió un error interno inesperado en Observability.</value></data>
+</root>
